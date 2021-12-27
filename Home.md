@@ -10,8 +10,20 @@ store.update({...})
 store.setLoading(true)
 
 store.restore()
+...
 ```
 **Query**
+
+```
+const query = Akita.createQuery(store)
+
+query.selectAll()
+
+query.select('name')
+
+query.select(['name', 'age'])
+```
+
 
 
 
